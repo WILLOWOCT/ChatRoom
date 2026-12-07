@@ -1,0 +1,22 @@
+# Qt 构建产物
+build/
+release/
+debug/
+*.o
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile
+Makefile.*
+*.qmake.stash
+.qtc_clangd/
+.qtcreator/
+
+# 本地作业产物
+screenshots/
+实验报告_*.docx
+build_report_exp4.py
+test_chat.py
+截图采集清单.txt
+录屏脚本.txt
+push.bat
