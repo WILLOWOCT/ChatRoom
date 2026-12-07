@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginWidget</class>
+ <widget class="QWidget" name="LoginWidget">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>360</width><height>440</height></rect></property>
+  <property name="windowTitle"><string>多线程聊天室 - 登录</string></property>
+  <property name="styleSheet"><string notr="true">QWidget#LoginWidget{background:#eef4fb;} QLabel#title{color:#fff;background:#16a085;font-size:22px;font-weight:bold;padding:12px;} QGroupBox{border:1px solid #b9c6d6;border-radius:12px;background:#fff;margin:14px;} QPushButton#loginBtn{background:#16a085;color:#fff;border-radius:6px;padding:8px;min-width:120px;} QPushButton#loginBtn:hover{background:#13997a;}</string></property>
+  <layout class="QVBoxLayout" name="root">
+   <item><widget class="QLabel" name="title"><property name="text"><string>  多线程聊天室</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+   <item><widget class="QGroupBox" name="groupBox">
+    <property name="title"><string>登录聊天室</string></property>
+    <layout class="QFormLayout" name="formLayout">
+     <item row="0" column="0"><widget class="QLabel" name="labelIp"><property name="text"><string>服务器IP地址：</string></property></widget></item>
+     <item row="0" column="1"><widget class="QLineEdit" name="ipEdit"><property name="text"><string>127.0.0.1</string></property></widget></item>
+     <item row="1" column="0"><widget class="QLabel" name="labelName"><property name="text"><string>昵称：</string></property></widget></item>
+     <item row="1" column="1"><widget class="QLineEdit" name="nameEdit"><property name="placeholderText"><string>输入你的昵称</string></property></widget></item>
+     <item row="2" column="0"><widget class="QLabel" name="labelPort"><property name="text"><string>端口：</string></property></widget></item>
+     <item row="2" column="1"><widget class="QLineEdit" name="portEdit"><property name="text"><string>2323</string></property></widget></item>
+    </layout>
+   </widget></item>
+   <item><layout class="QHBoxLayout" name="btnRow"><item><spacer name="sp"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="loginBtn"><property name="text"><string>登录聊天室</string></property></widget></item><item><spacer name="sp2"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item></layout></item>
+   <item><widget class="QLabel" name="hint"><property name="text"><string>提示：先启动服务器，再登录多个客户端测试广播</string></property><property name="alignment"><set>Qt::AlignHCenter</set></property><property name="styleSheet"><string notr="true">color:#888;font-size:11px;</string></property></widget></item>
+   <item><spacer name="vsp"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
